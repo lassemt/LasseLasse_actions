@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.13](https://github.com/lassemt/LasseLasse_actions/compare/v1.1.12...v1.1.13) (2026-11-30)
+
+
+### Miscellaneous
+
+* **deps:** bump amannn/action-semantic-pull-request ([2f7d88e](https://github.com/lassemt/LasseLasse_actions/commit/2f7d88e694ab13e0e13da0bf64ebadea9d98fa9b))
+* **deps:** bump amannn/action-semantic-pull-request from 6.1.2 to 6.1.4 ([f067c3c](https://github.com/lassemt/LasseLasse_actions/commit/f067c3c41488b571784a9e595e22f8c09e8b8e9b))
+
 ## [1.1.12](https://github.com/lassemt/LasseLasse_actions/compare/v1.1.11...v1.1.12) (2026-11-23)
 
 

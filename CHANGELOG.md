@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.1.14](https://github.com/lassemt/LasseLasse_actions/compare/v1.1.13...v1.1.14) (2026-12-21)
+
+
+### Miscellaneous
+
+* **deps:** bump aws-actions/configure-aws-credentials ([f8aef67](https://github.com/lassemt/LasseLasse_actions/commit/f8aef67e052b769f13a8c27fab5224cefe0dc7ae))
+* **deps:** bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.3 ([5dfdb44](https://github.com/lassemt/LasseLasse_actions/commit/5dfdb4425907cd5c28df760bea84d9bbd47092ec))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.3 ([f0ed090](https://github.com/lassemt/LasseLasse_actions/commit/f0ed0907e08841436daa9d0fa78a93f46d570b64))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.3 ([3ad6b62](https://github.com/lassemt/LasseLasse_actions/commit/3ad6b62ddcd47833c94847ae7f26fce1bafed043))
+* **deps:** bump reviewdog/action-actionlint from 1.84.1 to 1.85.2 ([854fb0a](https://github.com/lassemt/LasseLasse_actions/commit/854fb0a9a66b3826de3070f48259a9032a3b6db3))
+* **deps:** bump reviewdog/action-actionlint from 1.84.1 to 1.85.2 ([c228f7c](https://github.com/lassemt/LasseLasse_actions/commit/c228f7cad7380e0c16afc21ff93916b5f424ac4a))
+
 ## [1.1.13](https://github.com/lassemt/LasseLasse_actions/compare/v1.1.12...v1.1.13) (2026-11-30)
 
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.15](https://github.com/lassemt/LasseLasse_actions/compare/v1.1.14...v1.1.15) (2026-12-28)
+
+
+### Miscellaneous
+
+* **deps:** bump googleapis/release-please-action from 5.0.3 to 5.0.4 ([952cc68](https://github.com/lassemt/LasseLasse_actions/commit/952cc689b10abd0e9fd10df2afbd4fd50d38124a))
+* **deps:** bump googleapis/release-please-action from 5.0.3 to 5.0.4 ([20b22f5](https://github.com/lassemt/LasseLasse_actions/commit/20b22f58e85328625f7e5bdb568707c4a67a6ad6))
+* **deps:** bump reviewdog/action-actionlint from 1.85.2 to 1.85.3 ([722a28d](https://github.com/lassemt/LasseLasse_actions/commit/722a28d6dedbdbde0ffab0d8d747754c0bace66c))
+* **deps:** bump reviewdog/action-actionlint from 1.85.2 to 1.85.3 ([5fb8409](https://github.com/lassemt/LasseLasse_actions/commit/5fb8409fb64538e50b610b5113abd257fb7ecd84))
+
 ## [1.1.14](https://github.com/lassemt/LasseLasse_actions/compare/v1.1.13...v1.1.14) (2026-12-21)
 
 
